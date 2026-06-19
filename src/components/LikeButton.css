@@ -1,0 +1,19 @@
+.like-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 2px solid #ff0000;
+  background: white;
+  color: #ff0000;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.like-btn:hover {
+  transform: scale(1.05);
+}
+
+.like-btn.liked {
+  background: #ff0000;
+  color: white;
+}
